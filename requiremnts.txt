@@ -1,0 +1,4 @@
+flask
+flask-bcrypt
+Flask
+python-dotenv
